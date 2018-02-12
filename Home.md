@@ -3,7 +3,7 @@ Welcome to the hlasm-idea-plugin wiki!
 How-to install:
  1) install Intellij Idea 
  2) goto Settings->Plugins->Browse repositories->Manage repositories
- 3) add following URL to it https://github.com/rrevenantt/hlasm-idea-plugin/blob/master/hlasm-plugin/updatePlugins.xml
+ 3) add following URL to it https://raw.githubusercontent.com/rrevenantt/hlasm-idea-plugin/master/hlasm-plugin/updatePlugins.xml
  4) find hlasm-plugin, jcl-plugin and ftp plugin and install them
 
 
